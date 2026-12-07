@@ -6,7 +6,7 @@ use App\Http\Requests\StoreItemRequest;
 use App\Http\Requests\UpdateItemRequest;
 use App\Models\Category;
 use App\Models\Item;
-
+/** Nieuw */
 class ItemController extends Controller
 {
     /**
