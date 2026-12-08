@@ -4,7 +4,7 @@
     <h1>Items</h1>
 @section('content') 
     <p>This is the content for the page.</p>
-    <table>
+    <table border="1">
         <thead>
             <tr>
                 <th>Naam</th>
