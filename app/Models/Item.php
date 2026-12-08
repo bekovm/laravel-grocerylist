@@ -14,6 +14,6 @@ class Item extends Model
     return $this->belongsTo(Category::class);
 }
 
-    protected $fillable = ['name', 'description'];
+    protected $fillable = ['name', 'description', 'category_id'];
 }
 

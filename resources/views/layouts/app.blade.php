@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>App name - @yield('title')</title>
+        <title>Grocery List - @yield('laravel')</title>
     </head>
     <body>
         @include('partials.nav')
